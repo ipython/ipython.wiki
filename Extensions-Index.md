@@ -250,6 +250,18 @@ To install:
 ```text
     Download from: https://gist.githubusercontent.com/bfroehle/3458310/raw/biteymagic.py
 ```
+
+## Magic Markdown
+
+IPython cell magic with the %%mmd command allows to include python expressions (and other things) in a markdown text. The cells can be edited as markdown, python expression are indicated by the double mustaches.
+
+[Homepage](https://github.com/transfluxus/magic_markdown)
+
+To install:
+```
+pip install magic-markdown
+```
+
 ## Mathematica
 
 Mathematica can be integrated into notebooks using the `IPython-mathematicamagic-extension`. Install instructions and examples are included in a notebook on the GitHub page. Requires the mathlink python module distributed with Mathematica.
