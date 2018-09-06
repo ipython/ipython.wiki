@@ -838,3 +838,24 @@ For rendering, the extension uses the [abcjs](https://abcjs.net/) Javascript lib
 
 - [Homepage](https://github.com/akaihola/jupyter_abc)
 - [Documentation](https://github.com/akaihola/jupyter_abc/blob/master/README.rst)
+
+## pprintpp
+
+> `pprint++`: a drop-in replacement for `pprint` that's actually pretty
+
+An extension that displays python objects using `pprint++`.
+
+- [Homepage](https://github.com/wolever/pprintpp)
+- [Why is it prettier?](https://github.com/wolever/pprintpp#why-is-it-prettier)
+
+Installation:
+```
+$ pip install pprintpp
+- OR -
+$ easy_install pprintpp
+```
+
+Usage:
+```
+%load_ext pprintpp
+```
