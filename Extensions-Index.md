@@ -859,3 +859,17 @@ Usage:
 ```
 %load_ext pprintpp
 ```
+
+## Jupyter-skip-extension
+
+Jupyter-skip-extension adds the ability to skip the execution of a cell via the skip magic command.
+
+The skipping of a cell can be activated or deactivated by python logic.
+
+- [Homepage](https://github.com/RobbeSneyders/Jupyter-skip-extension)
+
+Installation:
+
+```
+Download from: https://github.com/RobbeSneyders/Jupyter-skip-extension/blob/master/skip_kernel_extension.py
+```
