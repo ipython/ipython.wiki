@@ -873,3 +873,15 @@ Installation:
 ```
 Download from: https://github.com/RobbeSneyders/Jupyter-skip-extension/blob/master/skip_kernel_extension.py
 ```
+
+## dpaste-magic
+
+Magic function that pushes or pulls code snippets out of dpaste.de. Helpful when sharing code on notebooks in classroom, coding together sessions, etc.
+
+- [Homepage](https://github.com/HerveMignot/dpaste_magic)
+
+Installation:
+
+```
+pip install dpaste-magic
+```
