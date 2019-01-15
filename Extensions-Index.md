@@ -658,6 +658,17 @@ Then just use the BeautifulSoup object loading into the current context.
 
 ![screenshot](https://raw.github.com/Psycojoker/ipython-beautifulsoup/master/teaser.png)
 
+## restmagic
+
+HTTP REST magic for IPython.
+
+[Homepage](https://pypi.org/project/restmagic)
+
+[Usage sample](https://nbviewer.jupyter.org/github/b3b/ipython-restmagic/blob/master/examples/usage.ipynb)
+
+To install (from command line):
+
+```pip install restmagic```
 
 ## Page navigation for IPython Notebook
 
