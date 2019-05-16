@@ -896,3 +896,15 @@ Installation:
 ```
 pip install dpaste-magic
 ```
+
+## imacropy
+
+Enable the IPython REPL to use [MacroPy3](https://github.com/azazel75/macropy) macros. Also includes a macro-enabling bootstrapper so that your main script can use macros.
+
+ - [Homepage](https://github.com/Technologicat/imacropy)
+
+Installation:
+
+```
+pip install imacropy
+```
