@@ -908,3 +908,16 @@ Installation:
 ```
 pip install imacropy
 ```
+
+## rust-magic
+
+Run rust code in python jupyter notebook with "%rust" line or "%%rust" cell magics.
+
+ - [Homepage](https://github.com/axil/rust-magic)
+
+Installation:
+
+```
+cargo install cargo-script
+pip install rust-magic
+```
