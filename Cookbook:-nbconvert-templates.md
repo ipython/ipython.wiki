@@ -13,3 +13,7 @@ In order to speed up the distribution of nbconvert templates and make it simpler
 ## Brian's Repository
 * Defines a custom LaTeX class and template file to create landscape, two column note-style documents used on [gitMechanics](https://www.gitmechanics.com).
 * https://github.com/BrianChevalier/texmf
+
+## nbcorg - notebook to emacs orgmode
+* Set of Templates/Exporters targeting [orgmode](https://orgmode.org/) with more options for treating code and output blocks than the nbconvert (via pandoc) default option
+* https://github.com/ahrenberg/nbcorg
