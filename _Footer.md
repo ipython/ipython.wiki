@@ -1,5 +1,1 @@
-# ML Samples (CPP?)
-
-***
-
-@github
+<!-- Do not put content here without thinking whether it _really_ makes sense to show on every page -->
