@@ -1,1 +1,3 @@
-<!-- Do not put content here without thinking whether it _really_ makes sense to show on every page -->
+
+x<-c(1,2,2)
+x
