@@ -921,3 +921,24 @@ Installation:
 cargo install cargo-script
 pip install rust-magic
 ```
+
+## watchmagic
+
+Add cell magic to IPython to re-evaluate cells on file changes. Based on [Watchdog](https://pythonhosted.org/watchdog/).
+
+ - [Homepage](https://github.com/gunnarvoet/watchmagic)
+
+Installation:
+```
+pip install watchmagic
+```
+
+Usage:
+```
+%load_ext watchmagic
+```
+```
+%%watch
+print('hello world')
+```
+
