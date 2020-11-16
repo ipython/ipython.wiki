@@ -909,6 +909,8 @@ Installation:
 pip install imacropy
 ```
 
+As of 2020, the new [`mcpyrate`](https://github.com/Technologicat/mcpyrate) macro expander integrates a more advanced version of `imacropy`, adding the ability to also define macros in the REPL. Its IPython extension is `mcpyrate.repl.iconsole`.
+
 ## rust-magic
 
 Run rust code in python jupyter notebook with "%rust" line or "%%rust" cell magics.
