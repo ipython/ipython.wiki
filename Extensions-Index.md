@@ -909,7 +909,7 @@ Installation:
 pip install imacropy
 ```
 
-As of 2020, the new [`mcpyrate`](https://github.com/Technologicat/mcpyrate) macro expander integrates a more advanced version of `imacropy`, adding the ability to also define macros in the REPL. Its IPython extension is `mcpyrate.repl.iconsole`.
+As of 2020, the new [`mcpyrate`](https://github.com/Technologicat/mcpyrate) macro expander integrates a more advanced version of `imacropy`, adding the ability to also define macros in the REPL. Its IPython extension is `mcpyrate.repl.iconsole`. It is included in the installation of `mcpyrate` itself, `pip install mcpyrate`.
 
 ## rust-magic
 
