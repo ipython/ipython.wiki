@@ -1,2 +1,2 @@
-print("hello")
+print("hello to the screen")
 
