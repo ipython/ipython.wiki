@@ -944,3 +944,14 @@ Usage:
 print('hello world')
 ```
 
+## CalcPy
+
+Calculator and advanced math solver in the comfort of your terminal using Python, IPython and SymPy.
+
+- [Homepage](https://github.com/idanpa/calcpy)
+
+Installation:
+
+```
+pip install git+https://github.com/idanpa/calcpy
+```
