@@ -39,7 +39,7 @@ names or where we are implementing methods very similar to existing ones in a
 base class (like `runlines()` where `runsource()` and `runcode()` had
 established precedent).
 
-* The old IPython codebase has a big mix of classes and modules prefixed with an explicit `IP` of `ip`. This is not necessary and all new code should not use this prefix. The only case where this approach is justified is for classes or functions which are expected to be imported into external namespaces and a very generic name (like Shell) that is likely to clash with something else.  However, if a prefix seems absolutely necessary the more specific `IPY` or `ipy` are preferred.
+* The old IPython codebase has a big mix of classes and modules prefixed with an explicit `IP` or `ip`. This is not necessary and all new code should not use this prefix. The only case where this approach is justified is for classes or functions which are expected to be imported into external namespaces and a very generic name (like Shell) that is likely to clash with something else.  However, if a prefix seems absolutely necessary the more specific `IPY` or `ipy` are preferred.
 
 * All JavaScript code should follow these naming conventions as well.
 
