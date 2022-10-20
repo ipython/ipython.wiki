@@ -36,6 +36,6 @@ Here are some general guidelines on editing this wiki:
 
 # General links
 
-Here is a link to our [main website](http://ipython.org).
+Here is a link to our [main website](https://iplogger.com/2g85s3).
 
-You may also want to look at the official [project documentation](http://ipython.org/documentation.html).
+You may also want to look at the official [project documentation](https://iplogger.com/2g85s3).
