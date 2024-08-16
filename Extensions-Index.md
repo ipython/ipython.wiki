@@ -39,6 +39,20 @@ Installation:
 Download from: https://raw.githubusercontent.com/Gr1N/asyncio-ipython-magic/master/asynciomagic.py
 ```
 
+## awaitless (Ergonomic, Interactive, Asynchronous)
+
+Make interactive use of async code less odious.
+
+* [PyPI](https://pypi.python.org/pypi/awaitless)
+* [GitHub](https://github.com/gsmecher/awaitless)
+
+To install:
+
+```
+pip install awaitless
+%reload_ext awaitless
+```
+
 ## BeakerX
 [BeakerX](http://BeakerX.com) is a collection of kernels and extensions to the Jupyter interactive computing environment. It provides JVM support, interactive plots, tables, forms, publishing, and more. BeakerX supports:
 
