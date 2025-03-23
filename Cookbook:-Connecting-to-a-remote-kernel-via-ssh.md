@@ -62,9 +62,9 @@ and you will have a qtconsole that is using the same kernel as the one on the se
 
 ## When server is not visible from the client
 
-The one extra step is that you might want to connect to a machine that is not visible from client.  Let's say there is now a machine `login` that has direct access to server, and login is visible on the internet, but server is not.
+The one extra step is that you might want to connect to a machine that is not visible from client.  Let's say there is now a machine `login` that has direct access to `server`, and `login` is visible on the internet, but `server` is not.
 
-The change on server is to listen on an external IP, either 0.0.0.0 or a specific interface:
+The change on `server` is to listen on an external IP, either 0.0.0.0 or a specific interface:
 
     server > ipython qtconsole --ip=192.168.1.2
     [IPKernelApp] To connect another client to this kernel, use:
@@ -82,7 +82,7 @@ Again, you can set up manual tunnels, but they will be slightly different:
     [client] $ ssh login -f -N -L 55460:server:55460
     etc.
 
-That is, when client asks for these ports on localhost, they will actually get the ports on server, using login as an intermediary.
+That is, when client asks for these ports on localhost, they will actually get the ports on server, using `login` as an intermediary.
 
 
 ## `%connect_info`
