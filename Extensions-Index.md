@@ -136,6 +136,18 @@ To install :
 Download from: https://cdcvs.fnal.gov/redmine/projects/ipython_ext/repository/revisions/master/raw/ipythonPexpect.py
 ```
 
+## Dockyter
+
+Run heavy CLI tools packaged as Docker images (or via a remote HTTP API) from IPython / Jupyter using a `%%docker` cell magic and optional `!` shell redirection.
+
+* **Code**: https://github.com/Lunfeer/dockyter  
+* **PyPI**: https://pypi.org/project/dockyter/  
+* **Example notebooks (nbviewer)**:  
+  * Local CLI: https://nbviewer.org/github/Lunfeer/dockyter/blob/main/docs/examples/01_local_cli.ipynb  
+  * ML tool in Docker: https://nbviewer.org/github/Lunfeer/dockyter/blob/main/docs/examples/02_ml_tool_in_docker.ipynb  
+  * API backend: https://nbviewer.org/github/Lunfeer/dockyter/blob/main/docs/examples/03_api_backend.ipynb  
+  * Config + profiles: https://nbviewer.org/github/Lunfeer/dockyter/blob/main/docs/examples/04_config_profiles.ipynb  
+
 
 ## fortran magic
 
